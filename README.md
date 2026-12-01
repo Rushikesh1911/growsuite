@@ -129,5 +129,12 @@ The app will be running at `http://localhost:3000`.
 
 ---
 
+
+---
+
+## GrowthX Off Campus Verification
+
+Verification code: `WZM6P6`
+
 Built by [Rushikesh](https://github.com/Rushikesh1911)  
 & https://rushixh.vercel.app
